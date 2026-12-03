@@ -1,0 +1,11 @@
+{
+  "game": "1.1.0",
+  "version": "1.20",
+  "required_pc": "1.6",
+  "required_phone": "1.6",
+  "limited": false,
+  "restricted_pc": true,
+  "restricted_phone": false,
+  "url": "https://raw.githubusercontent.com/danilopetkivich-creator/niptonium/main/nept.so",
+  "sha256": "3e7e5535ca54b5dbb551e5a6ba47e6a89fc8934b74fd51fec29e52da831a3bc1"
+}
